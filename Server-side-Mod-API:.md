@@ -40,7 +40,7 @@ server.lazyUnicast(username, "set_pos", x, y)
 ```
 
 
-### `entities`
+## `entities`
 This table contains all of the entities types across all mods.<br>
 The name of the entity is the same as the filename that it was defined in.
 ```lua
