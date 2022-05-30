@@ -1,20 +1,25 @@
 
 
-`audio` - same as love API <br>
-`graphics` - same as love API <br>
-`keyboard` - same as love API <br>
-`mouse` - same as love API <br>
+### `audio`
+same as love API <br>
+### `graphics` 
+same as love API <br>
+### `keyboard`
+same as love API <br>
+### `mouse`
+same as love API <br>
 
+--------------------------------------
 
+### `assets`
 All images and sounds are automatically loaded in, and images are put in a texture atlas.<br>
 All you need to do is put them in the `assets` folder.<br>
-`assets` - The table where the assets are stored!<br>
 `assets.images` images are stored here, via their filename (minus extension)<br>
 `assets.sounds` sounds are stored here, via their filename (minus extension)<br>
 
+-----------------------------------------------------
 
-### `client` table:
-(Don't worry, the event names are compressed into integers before sending across)
+### `client`
 ```lua
 
 -- Listen to messages from the server:
@@ -26,6 +31,10 @@ end)
 -- Send a message to the server:
 client.send("player_use_ability", ability_type)
 
+-- (The event names are compressed into integers before sending across)
+
+
+
 
 -- Send a "lazy" message to the server:
 client.lazySend("player_move_to", x, y)
@@ -35,7 +44,8 @@ client.lazySend("player_move_to", x, y)
 
 ```
 
-### Common API:
+
+# __COMMON API:__
 (This API is the same on the server side.)
 ```lua
 
@@ -70,3 +80,5 @@ array() -- Creates an array to store stuff in
     array:add(x) -- adds to array
     array:pop(i) -- pops from array
     array:size() -- size of array
+
+```
