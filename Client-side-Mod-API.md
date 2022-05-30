@@ -1,17 +1,17 @@
 
 
-### `audio`
+## `audio`
 same as love API <br>
-### `graphics` 
+## `graphics` 
 same as love API <br>
-### `keyboard`
+## `keyboard`
 same as love API <br>
-### `mouse`
+## `mouse`
 same as love API <br>
 
 --------------------------------------
 
-### `assets`
+## `assets`
 All images and sounds are automatically loaded in, and images are put in a texture atlas.<br>
 All you need to do is put them in the `assets` folder.<br>
 `assets.images` images are stored here, via their filename (minus extension)<br>
@@ -19,7 +19,7 @@ All you need to do is put them in the `assets` folder.<br>
 
 -----------------------------------------------------
 
-### `client`
+## `client`
 ```lua
 
 -- Listen to messages from the server:
@@ -45,7 +45,7 @@ client.lazySend("player_move_to", x, y)
 ```
 
 
-# __COMMON API:__
+## __COMMON API:__
 (This API is the same on the server side.)
 ```lua
 
