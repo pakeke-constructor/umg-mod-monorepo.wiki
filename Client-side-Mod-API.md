@@ -1,16 +1,16 @@
 
 
-`audio` - same as love API
-`graphics` - same as love API
-`keyboard` - same as love API
-`mouse` - same as love API
+`audio` - same as love API <br>
+`graphics` - same as love API <br>
+`keyboard` - same as love API <br>
+`mouse` - same as love API <br>
 
 
 All images and sounds are automatically loaded in, and images are put in a texture atlas.<br>
-All you need to do is put them in the `assets` folder.
-`assets` - The table where the assets are stored!
-`assets.images` images are stored here, via their filename (minus extension)
-`assets.sounds` sounds are stored here, via their filename (minus extension)
+All you need to do is put them in the `assets` folder.<br>
+`assets` - The table where the assets are stored!<br>
+`assets.images` images are stored here, via their filename (minus extension)<br>
+`assets.sounds` sounds are stored here, via their filename (minus extension)<br>
 
 
 ### `client` table:
