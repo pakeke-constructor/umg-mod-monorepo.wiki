@@ -10,16 +10,13 @@ Groups can be made on both server-side and client-side, (they work the same.)
 ## Creation:
 ```lua
 local my_group = group("x", "y", "z")
+-- This group will automatically contain all entities
+-- with `x`, `y`, and `z` components.
 ```
-^^^ This group will automatically contain all entities
-with `x`, `y`, and `z` components.<br>
-For example, if an entity is defined with the following components:
-```lua
-return {
-    "x", "y", "shield", "inventory", "image", "z"
-}
-```
-It will be placed in the group, because it has all the required `x, y, z` components.
+
+It doesn't matter what other components the entity has; so long as it
+has all of the required components.
+
 
 ## Usage:
 
