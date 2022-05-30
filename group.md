@@ -1,10 +1,9 @@
 
-Groups hold [entities](entity.md). 
-Upon creation, entities are automatically put in groups.
-
+Groups hold [entities](entity). <br>
+Upon creation, entities are automatically put in groups. <br>
 You should never manually place entities in groups; it is done for you.
 
-Groups can be made on both server-side and client-side; (they work the same)
+Groups can be made on both server-side and client-side, (they work the same.)
 
 
 
@@ -43,12 +42,8 @@ We can also get the size of a group:
 
 print(my_group:size() == #my_group) -- prints `true`
 
-
 ```
 
-
-
-------------------------------------------------
 
 ## Callbacks:
 
