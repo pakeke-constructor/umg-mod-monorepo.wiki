@@ -1,7 +1,5 @@
 
-# Entities
 
--------------------------------------------
 
 Entities are the "Game-Objects" of @game@; pretty much everything is an entity.
 
