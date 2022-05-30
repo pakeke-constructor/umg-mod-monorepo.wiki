@@ -16,8 +16,8 @@ The components of an entity will determine what [group](group) it belongs to.
 
 ### API reference:
 There are two API references, one for server side, and one for client side:<br>
-- [Server side API](server_api)<br>
-- [Client side API](client_api)<br>
+- [Server side API](Server side Mod API)<br>
+- [Client side API](Client side Mod API)<br>
 
 
 
