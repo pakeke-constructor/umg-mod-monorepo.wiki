@@ -6,7 +6,7 @@ pretty much everything is an entity. <br>
 Entities can only be created on server-side. <br>
 When an entity is created, it is automatically sent over to client-side on the next frame.
 
-Entities are stored in [groups](group.md).
+Entities are stored in [groups](group).
 
 
 ## Defining entities:
@@ -37,7 +37,7 @@ that entity-type.<br>
 This allows us to save a lot of memory, as each entity only stores it's
 **regular components.**
 
-Note that [groups](group.md) do not care whether a component is shared or not.<br>
+Note that [groups](group) do not care whether a component is shared or not.<br>
 These entities will be put in all the same groups:
 ```lua
 { "x", "y", "z" }
