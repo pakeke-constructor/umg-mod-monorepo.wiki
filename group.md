@@ -12,9 +12,8 @@ Groups can be made on both server-side and client-side, (they work the same.)
 local my_group = group("x", "y", "z")
 ```
 ^^^ This group will automatically contain all entities
-with `x`, `y`, and `z` components.
-
-For example, if an entity is defined as so:
+with `x`, `y`, and `z` components.<br>
+For example, if an entity is defined with the following components:
 ```lua
 return {
     "x", "y", "shield", "inventory", "image", "z"
@@ -38,8 +37,8 @@ end
 
 
 -- This also works:
-for i=1, #my_group do
-    local ent = my_group[i]
+for i=1, #draw_group do
+    local ent = draw_group[i]
     ... -- draw the ent
 end
 
