@@ -45,7 +45,7 @@ client.lazySend("player_move_to", x, y)
 ```
 
 
-## __COMMON API:__
+# __COMMON API:__
 (This API is the same on the server side.)
 ```lua
 
