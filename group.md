@@ -7,7 +7,7 @@ Groups can be made on both server-side and client-side, (they work the same.)
 
 
 
-## Usage:
+## Creation:
 ```lua
 local my_group = group("x", "y", "z")
 ```
@@ -22,27 +22,32 @@ return {
 ```
 It will be placed in the group, because it has all the required `x, y, z` components.
 
-From here, we can iterate over all the entities in a group:
+## Usage:
+
+Groups are often used to iterate over entities with certain charactaristics.<br>
+For example, let say we wanted to iterate over all entities that should be drawn:
 
 ```lua
-for i, ent in ipairs(my_group) do
-    print("position entity: ", ent.x, ent.y, ent.z)
+local draw_group = group("x", "y", "image")
+-- Entities that should be drawn all have x,y, and image components.
+
+
+for i, ent in ipairs(draw_group) do
+    ... -- draw the ent
 end
+
 
 -- This also works:
 for i=1, #my_group do
-    local ent = my_group[i] 
-    print("position entity: ", ent.x, ent.y, ent.z)
+    local ent = my_group[i]
+    ... -- draw the ent
 end
 
 ```
 
-We can also get the size of a group:
-```lua
+We can also get the size of a group:<br>
+`my_group:size() == #my_group` this is `true`
 
-print(my_group:size() == #my_group) -- prints `true`
-
-```
 
 
 ## Callbacks:
