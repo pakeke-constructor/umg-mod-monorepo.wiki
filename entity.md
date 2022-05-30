@@ -2,7 +2,6 @@
 
 
 Entities are the "Game-Objects" of @game@; pretty much everything is an entity.
-
 **Think of an entity as like a glorified lua table.**
 
 ---------------------------------------
