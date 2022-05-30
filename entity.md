@@ -11,7 +11,7 @@ Entities are stored in [groups](group).
 
 ## Defining entities:
 
-All entities are defined inside the `entities` folder. <br>
+All entities are defined inside the `entities` folder of a mod. <br>
 Each entity definition is a lua file, that returns an "entity definition" table.
 Example:
 ```lua
