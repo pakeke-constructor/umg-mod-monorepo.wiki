@@ -14,10 +14,10 @@ receiving player input, etc.
 
 -------------------------------------------------
 
-Every game object in @game@ is an [entity](https://github.com/pakeke-constructor/mod-testing/files/8794745/entity.md).
+Every game object in @game@ is an [entity](entity).
 Think of an entity as a glorified lua table. 
 
-The components of an entity will determine what [group](https://github.com/pakeke-constructor/mod-testing/files/8794744/group.md) it belongs to.
+The components of an entity will determine what [group](group) it belongs to.
 
 
 
